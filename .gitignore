@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+*.log
+*.apk
+*.aab
+android/keystore.properties
+android/app/*.jks
+android/app/*.keystore
+android/local.properties
